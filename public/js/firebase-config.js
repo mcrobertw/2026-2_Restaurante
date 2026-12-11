@@ -9,12 +9,12 @@
 
 // ── 1. CREDENCIALES DE TU PROYECTO FIREBASE ────────────────────────────────
 const firebaseConfig = {
-  apiKey: "AIzaSyBsP46I077eo1EFzvvSU84KkUGBsoGb2-8",
-  authDomain: "restaurante-moo.firebaseapp.com",
-  projectId: "restaurante-moo",
-  storageBucket: "restaurante-moo.firebasestorage.app",
-  messagingSenderId: "70817789983",
-  appId: "1:70817789983:web:a13fa743b04b02a8c1fd2a"
+  apiKey: "AIzaSyDiIXUU-KTeZUBrtBuTPeCe-HDbnC4KRLY",
+  authDomain: "restaurante2026-2.firebaseapp.com",
+  projectId: "restaurante2026-2",
+  storageBucket: "restaurante2026-2.firebasestorage.app",
+  messagingSenderId: "529569623923",
+  appId: "1:529569623923:web:c1f4b640f8cae4b5455f06"
 };
 
 // ── 2. INICIALIZAR FIREBASE (Garantizar Singleton) ──────────────────────────
